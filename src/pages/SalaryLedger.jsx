@@ -155,8 +155,10 @@ export default function SalaryLedgerPage() {
                 <button onClick={handleExport} className="btn btn-excel">📊 Excel</button>
                 <button onClick={() => window.print()} className="btn btn-print">🖨️ PDF Export</button>
                 <button onClick={handleClearAll} className="btn btn-print" style={{background: '#dc2626'}}>🗑️ Clear All</button>
-
-
+                <button
+                    onClick={handleToggleHistory}
+                    className="btn btn-save"
+                    style={{ background: historyEnabled ? '#2563eb' : '#64748b' }}
                 >
                     {historyEnabled ? '📜 History ON' : '📜 History OFF'}
                 </button>
